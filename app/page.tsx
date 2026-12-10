@@ -105,19 +105,23 @@ export default function Home() {
       </div>
     </section>
 
-    <section className="frame contact" id="contact">
-      <div>
-        <h2>Let’s have a chat</h2>
-        <a href={links.email} className="text-link">{emailAddress}</a>
-        <p className="contact-social"><a href={links.linkedin} className="text-link">Let’s connect on LinkedIn</a></p>
-      </div>
-      <div id="resumes">
-        <h3>Download a résumé</h3>
-        <ul className="resume-links">
-          <li><a href="/resumes/software-engineering.pdf" download>Software Engineering <span>PDF</span></a></li>
-          <li><a href="/resumes/data-science.pdf" download>Data Science <span>PDF</span></a></li>
-          <li><a href="/resumes/product.pdf" download>Product <span>PDF</span></a></li>
-        </ul>
+    <section className="frame contact" id="contact" aria-labelledby="contact-title">
+      <div className="contact-spread">
+        <div className="contact-intro">
+          <h2 id="contact-title">Let’s have a chat</h2>
+          <dl className="contact-links">
+            <div><dt>Email</dt><dd><a href={links.email}>{emailAddress}</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href={links.linkedin}>Let’s connect</a></dd></div>
+          </dl>
+        </div>
+        <div className="contact-resumes" id="resumes">
+          <h3>Download a résumé</h3>
+          <ul className="resume-links">
+            <li><a href="/resumes/software-engineering.pdf" download>Software Engineering <span>PDF</span></a></li>
+            <li><a href="/resumes/data-science.pdf" download>Data Science <span>PDF</span></a></li>
+            <li><a href="/resumes/product.pdf" download>Product <span>PDF</span></a></li>
+          </ul>
+        </div>
       </div>
     </section>
   </main>;

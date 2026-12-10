@@ -198,13 +198,22 @@ img { display: block; max-width: 100%; height: auto; }
 .about-preview > div { padding-bottom: clamp(32px, 5.3vw, 74px); }
 .about-preview p { max-width: 56ch; color: var(--muted); margin-top: .7rem; }
 .about-preview .opening-links { margin-top: .9rem; }
-.contact {
-  display: grid; grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); gap: clamp(1.5rem, 7vw, 7rem);
-  align-items: start; padding-block: var(--section-space);
+.contact { padding-block: var(--section-space); }
+.contact-spread {
+  display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr);
+  background: var(--ivory); border: 1px solid var(--line); border-top: 3px solid var(--wine);
 }
-.contact h2 { margin-bottom: .45em; }
-.contact h3 { font-size: clamp(1.65rem, 2.5vw, 2.25rem); margin-bottom: .58rem; }
-.contact-social { margin-top: .42rem; }
+.contact-intro, .contact-resumes { padding: clamp(1rem, 3.9vw, 3.4rem); }
+.contact-resumes { border-left: 1px solid var(--line); }
+.contact h2 { font-size: clamp(2.1rem, 4.5vw, 4.1rem); margin-bottom: .58em; }
+.contact h3 { font-size: clamp(1.65rem, 2.5vw, 2.25rem); margin-bottom: .8em; }
+.contact-links > div {
+  display: grid; grid-template-columns: minmax(0, 5.5rem) minmax(0, 1fr);
+  gap: .18rem .7rem; align-items: baseline; padding-block: .65rem; border-top: 1px solid var(--line);
+}
+.contact-links { border-bottom: 1px solid var(--line); }
+.contact-links dt { color: var(--muted); font-size: .74rem; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+.contact-links a { color: var(--wine); font-weight: 650; font-size: .94rem; overflow-wrap: anywhere; }
 .resume-links { list-style: none; padding: 0; margin: 0; border-bottom: 1px solid var(--line); }
 .resume-links li { border-top: 1px solid var(--line); }
 .resume-links a {
@@ -293,7 +302,8 @@ tbody th { font-weight: 550; }
   .top nav a { font-size: .81rem; padding-block: .47rem; }
   .masthead h1 { font-size: clamp(2.95rem, 11.65vw, 5.25rem); margin-block: .17em .26em; }
   .opening-spread, .work-notes, .internship-spread, .research-promo, .about-preview,
-  .contact, .detail-columns, .bio-spread { grid-template-columns: 1fr; }
+  .contact-spread, .detail-columns, .bio-spread { grid-template-columns: 1fr; }
+  .contact-resumes { border-left: 0; border-top: 1px solid var(--line); }
   .opening-spread { gap: .72rem; }
   .opening-photo img { aspect-ratio: 1.66; }
   .opening-photo figcaption { font-size: .75rem; padding-block: .38rem; }
@@ -320,6 +330,7 @@ tbody th { font-weight: 550; }
   .footer { padding-block: .65rem; }
 }
 @media (max-width: 480px) {
+  .contact-links > div { grid-template-columns: 1fr; }
   .top nav { column-gap: .7rem; }
   .top nav a { font-size: .77rem; }
   .project, .table-grid, .dataset-grid, .list > div { grid-template-columns: 1fr; }
