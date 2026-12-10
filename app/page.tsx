@@ -5,6 +5,8 @@ import Projects from "./projects";
 export const metadata = { alternates: { canonical: "/" } };
 
 const featured = projects.filter(project => project.slug === "clockback" || project.slug === "codematch");
+const previewSlugs = new Set(["assignment-autograder", "pricesense", "news2nifty"]);
+const additionalProjects = projects.filter(project => previewSlugs.has(project.slug));
 
 export default function Home() {
   return <main id="main">
@@ -52,6 +54,12 @@ export default function Home() {
               <p>{project.summary}</p>
             </article>)}
           </div>
+          <ul className="more-work" aria-label="More projects">
+            {additionalProjects.map(project => <li key={project.slug}>
+              <Link href={`/work/${project.slug}/`}>{project.name}</Link>
+              <span>{project.title}</span>
+            </li>)}
+          </ul>
           <nav className="index-links" aria-label="Browse project categories">
             <Link href="/projects/">Project index</Link>
             <Link href="/projects/?for=engineering#projects">Software Engineering</Link>
