@@ -43,6 +43,12 @@ export default function Home() {
       </article>
       <section className="project-excerpts" id="projects" aria-label="Projects">
         <Projects compact>
+          <nav className="index-links" aria-label="Browse project categories">
+            <Link href="/projects/">Project index</Link>
+            <Link href="/projects/?for=engineering#projects">Software Engineering</Link>
+            <Link href="/projects/?for=data#projects">AI/ML &amp; Data</Link>
+            <Link href="/projects/?for=product#projects">Product</Link>
+          </nav>
           <div className="work-notes">
             {projects.map(project => <article key={project.slug}>
               <p className="eyebrow">{project.category}</p>
@@ -50,12 +56,6 @@ export default function Home() {
               <p>{project.summary}</p>
             </article>)}
           </div>
-          <nav className="index-links" aria-label="Browse project categories">
-            <Link href="/projects/">Project index</Link>
-            <Link href="/projects/?for=engineering#projects">Software Engineering</Link>
-            <Link href="/projects/?for=data#projects">AI/ML &amp; Data</Link>
-            <Link href="/projects/?for=product#projects">Product</Link>
-          </nav>
         </Projects>
       </section>
     </section>

@@ -37,7 +37,7 @@ export const amazon: CaseStudy = {
     ["Orchestration and context", "Sequential tool calls grew the context window and degraded model attention. I grouped related calls in compound MCP tools and used prompt guardrails to reduce hallucinations and protect sensitive data."],
     ["Data pipelines and permissions", "I worked across Athena, Glue, DynamoDB and S3, creating least-privilege IAM roles and deploying Glue jobs to process enriched production data for reconciliation."],
     ["Self-service data sharing", "I also built a React and TypeScript micro-frontend with a seven-step wizard that guided users through a data-sharing workflow."],
-    ["Production outcomes", "The system reduced triage from over five hours to approximately fifteen minutes. One production run resolved 83% of requests, with Slack alerts handling edge cases. The workflow diagram summarizes CV-disclosed responsibilities."],
+    ["Production outcomes", "The system reduced triage from over five hours to approximately fifteen minutes. One production run resolved 83% of requests, with Slack alerts handling edge cases."],
   ],
 };
 

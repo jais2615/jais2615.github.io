@@ -125,7 +125,7 @@ img { display: block; max-width: 100%; height: auto; }
 .index-links, .reading-paths {
   display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1.35rem; font-size: .88rem;
 }
-.index-links { border-top: 1px solid var(--line); margin-top: 2rem; padding-block: .65rem; }
+.index-links { padding-block: .3rem .85rem; }
 .index-links a:first-child { font-weight: 650; color: var(--wine); }
 .index-links a:not(:first-child), .reading-paths a { color: var(--muted); text-decoration: none; }
 .index-links a:hover, .reading-paths a:hover, .reading-paths a[aria-current] { color: var(--wine); text-decoration: underline; }
