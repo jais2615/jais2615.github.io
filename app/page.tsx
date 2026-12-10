@@ -4,9 +4,9 @@ import Projects from "./projects";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-const featured = projects.filter(project => project.slug === "clockback" || project.slug === "codematch");
-const previewSlugs = new Set(["assignment-autograder", "pricesense", "news2nifty"]);
-const additionalProjects = projects.filter(project => previewSlugs.has(project.slug));
+const featuredSlugs = new Set(["clockback", "codematch"]);
+const featured = projects.filter(project => featuredSlugs.has(project.slug));
+const additionalProjects = projects.filter(project => !featuredSlugs.has(project.slug));
 
 export default function Home() {
   return <main id="main">
