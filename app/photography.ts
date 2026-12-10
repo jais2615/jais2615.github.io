@@ -1,33 +1,59 @@
 export type Photograph = {
+  id: string;
   src: string;
   alt: string;
-  aspectRatio: number;
+  caption: string;
+  width: number;
+  height: number;
 };
 
 export const photographs: Photograph[] = [
   {
+    id: "sunset",
     src: "/photography/sunset-on-the-water.webp",
-    aspectRatio: 1600 / 1200,
     alt: "The setting sun casts a golden reflection across water as a small boat crosses.",
+    caption: "Sunset on the water",
+    width: 1600,
+    height: 1200,
   },
   {
+    id: "bougainvillea",
+    src: "/photography/bougainvillea.webp",
+    alt: "Pink bougainvillea hangs over a fence alongside a path.",
+    caption: "Bougainvillea by the path",
+    width: 1440,
+    height: 1581,
+  },
+  {
+    id: "mountain-valley",
     src: "/photography/mountain-valley.webp",
-    aspectRatio: 1080 / 806,
     alt: "Sunlit mountain slopes frame a wooded valley with distant peaks.",
+    caption: "A valley in layers",
+    width: 1080,
+    height: 806,
   },
   {
-    src: "/photography/lotus-pond.webp",
-    aspectRatio: 1,
-    alt: "Pink blooms and round lily pads on a quiet pond.",
+    id: "pond",
+    src: "/photography/pond-in-bloom.jpg",
+    alt: "Pink water lilies rise above round lily pads and reflect in a pond.",
+    caption: "Pond in bloom",
+    width: 1600,
+    height: 1578,
   },
   {
+    id: "orange-blossoms",
     src: "/photography/warm-blooms.webp",
-    aspectRatio: 1200 / 1600,
     alt: "A cluster of orange blossoms lit from above.",
+    caption: "Orange blossoms",
+    width: 1200,
+    height: 1600,
   },
   {
+    id: "waterfront",
     src: "/photography/harbour-reflections.webp",
-    aspectRatio: 960 / 1280,
     alt: "Pink evening clouds and waterfront lights reflected in still water.",
+    caption: "Evening at the waterfront",
+    width: 960,
+    height: 1280,
   },
 ];

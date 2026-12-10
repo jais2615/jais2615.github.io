@@ -21,7 +21,12 @@ export default function Layout({children}: {children:React.ReactNode}) {
     <header className="top"><div className="frame top-inner">
       <Link className="wordmark" href="/" aria-label="Jaismeen Kaur, home"><span className="monogram" aria-hidden="true">JK</span> Jaismeen Kaur</Link>
       <nav aria-label="Main navigation">
-        <Link href="/#experience">Internship</Link><Link href="/#projects">Project index</Link><Link href="/research/">Research</Link><Link href="/#beyond-engineering">Beyond work</Link><Link href="/#about">About</Link><Link href="/#contact" className="nav-contact">Contact</Link>
+        <Link href="/#experience">Work</Link>
+        <Link href="/projects/">Projects</Link>
+        <Link href="/research/">Research</Link>
+        <Link href="/journal/">Journal</Link>
+        <Link href="/about/">About</Link>
+        <Link href="/#contact" className="nav-contact">Contact</Link>
       </nav>
     </div></header>
     {children}

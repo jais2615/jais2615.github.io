@@ -18,13 +18,13 @@ The GitHub repository is `jais2615.github.io`, which serves the site from the do
 - Replace the files in `public/resumes/` to update public downloads. The current PDFs preserve the CV content and remove the phone number, roll number and secondary email.
 - Keep the contact email and social profiles in `app/content.ts` current.
 
-## Design
+## Editorial layout
 
-The site uses DM Serif Display for editorial headings and Geist for reading, with warm ivory, dusty rose, plum and muted sage. Project categories and dates accompany each summary. Use `/?for=engineering#projects`, `/?for=data#projects`, or `/?for=product#projects` to show only relevant projects, with short reader-specific notes and a link to the matching résumé. The homepage and photo journal use photographs supplied by Jaismeen. Recruiters can reach Amazon directly from Experience or open the research page from the main navigation.
+The homepage introduces Jaismeen with a nameplate, a photograph, a short bio, and an Amazon internship feature. The project index lives at `/projects/`, with Software Engineering, AI/ML & Data, and Product views. Previous links such as `/?for=data#projects` still show the requested category. The About page contains the full education, skills, extracurriculars, and contest entries.
 
 ## Photography journal
 
-Add your own photos under `public/photography/` and add entries in `app/photography.ts` with a root-relative `src`, descriptive `alt`. The gallery shows a short note until entries are added. The journal scrolls horizontally, with each photo keeping its original aspect ratio. Each photo opens in a keyboard-accessible lightbox.
+Use `/journal/` to see the full set. Add Jaismeen’s own photographs under `public/photography/` and give each entry in `app/photography.ts` an ID, root-relative image path, descriptive alt text, caption, width, and height. The gallery displays images at their supplied proportions and opens those same files in a keyboard-accessible lightbox.
 
 ## Source notes
 

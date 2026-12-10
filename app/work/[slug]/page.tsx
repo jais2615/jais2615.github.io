@@ -17,7 +17,7 @@ export default async function CaseStudy({params}:Props){
   const study = studies.find(item=>item.slug===slug);
   if (!study) notFound();
   return <main id="main" className="frame detail">
-    <Link className="back" href={slug==="amazon"?"/#experience":"/#projects"}>{slug==="amazon"?"Back to experience":"Back to projects"}</Link>
+    <Link className="back" href={slug==="amazon"?"/#experience":"/projects/"}>{slug==="amazon"?"Back to experience":"Back to projects"}</Link>
     <header className="detail-header"><p className="eyebrow">{study.category}</p><h1>{study.name}<em>{study.title}</em></h1><p className="detail-summary">{study.summary}</p><p className="muted">{study.context} · {study.date}</p>
       <div className="actions">{study.repo && <a className="button primary" href={study.repo}>View GitHub repository</a>}{study.deck && <a className="button" href={study.deck}>View project deck</a>}{study.demo && <a className="button" href={study.demo}>Open Streamlit demo</a>}</div>
     </header>
