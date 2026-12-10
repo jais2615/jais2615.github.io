@@ -4,10 +4,6 @@ import Projects from "./projects";
 
 export const metadata = { alternates: { canonical: "/" } };
 
-const featuredSlugs = new Set(["clockback", "codematch"]);
-const featured = projects.filter(project => featuredSlugs.has(project.slug));
-const additionalProjects = projects.filter(project => !featuredSlugs.has(project.slug));
-
 export default function Home() {
   return <main id="main">
     <section className="frame masthead" aria-labelledby="intro">
@@ -48,18 +44,12 @@ export default function Home() {
       <section className="project-excerpts" id="projects" aria-label="Projects">
         <Projects compact>
           <div className="work-notes">
-            {featured.map(project => <article key={project.slug}>
+            {projects.map(project => <article key={project.slug}>
               <p className="eyebrow">{project.category}</p>
               <h3><Link href={`/work/${project.slug}/`}>{project.name}</Link></h3>
               <p>{project.summary}</p>
             </article>)}
           </div>
-          <ul className="more-work" aria-label="More projects">
-            {additionalProjects.map(project => <li key={project.slug}>
-              <Link href={`/work/${project.slug}/`}>{project.name}</Link>
-              <span>{project.title}</span>
-            </li>)}
-          </ul>
           <nav className="index-links" aria-label="Browse project categories">
             <Link href="/projects/">Project index</Link>
             <Link href="/projects/?for=engineering#projects">Software Engineering</Link>

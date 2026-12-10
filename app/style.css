@@ -117,19 +117,11 @@ img { display: block; max-width: 100%; height: auto; }
 .internship-proof dd span { font-size: .63em; vertical-align: .12em; }
 .internship-proof dt { margin-top: .35rem; color: var(--muted); font-size: .875rem; }
 .project-excerpts { margin-top: clamp(24px, 4vw, 55px); }
-.work-notes { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.4rem, 5vw, 5rem); }
+.work-notes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.4rem, 5vw, 5rem); row-gap: clamp(1.4rem, 3vw, 3rem); }
 .work-notes article { border-top: 1px solid var(--line); padding-top: 1rem; }
 .work-notes h3 { margin-block: .25em .24em; }
 .work-notes h3 a { text-decoration-color: #b58894; text-decoration-thickness: 1px; }
 .work-notes article > p:last-child { color: var(--muted); max-width: 44ch; }
-.more-work { list-style: none; padding: 0; margin: clamp(1.4rem, 3vw, 2.5rem) 0 0; }
-.more-work li {
-  display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr);
-  gap: .2rem 1rem; align-items: baseline; border-top: 1px solid var(--line); padding-block: .72rem;
-}
-.more-work a { font: clamp(1.18rem, 2.2vw, 1.7rem)/1.2 var(--serif); text-decoration-thickness: 1px; }
-.more-work span { color: var(--muted); font-size: .9rem; }
-.more-work + .index-links { margin-top: 0; }
 .index-links, .reading-paths {
   display: flex; align-items: baseline; flex-wrap: wrap; gap: .3rem 1.35rem; font-size: .88rem;
 }
@@ -200,7 +192,7 @@ img { display: block; max-width: 100%; height: auto; }
   align-items: center; padding-block: clamp(32px, 5.3vw, 74px);
 }
 .about-preview > img, .bio-spread img {
-  width: min(100%, 330px); aspect-ratio: 1; object-fit: cover; object-position: center 82%; mix-blend-mode: multiply;
+  width: min(100%, 330px); aspect-ratio: 4 / 5; object-fit: cover; object-position: center bottom; mix-blend-mode: multiply;
 }
 .about-preview p { max-width: 56ch; color: var(--muted); margin-top: .7rem; }
 .about-preview .opening-links { margin-top: .9rem; }
@@ -326,7 +318,7 @@ tbody th { font-weight: 550; }
 @media (max-width: 480px) {
   .top nav { column-gap: .7rem; }
   .top nav a { font-size: .77rem; }
-  .project, .table-grid, .dataset-grid, .list > div, .more-work li { grid-template-columns: 1fr; }
+  .project, .table-grid, .dataset-grid, .list > div { grid-template-columns: 1fr; }
   .project { padding-block: .95rem; }
   .list > div { gap: .12rem; }
   .bars li { grid-template-columns: 1fr auto; }
