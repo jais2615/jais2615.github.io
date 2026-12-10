@@ -34,11 +34,11 @@ export const photographs: Photograph[] = [
   },
   {
     id: "pond",
-    src: "/photography/pond-in-bloom.jpg",
+    src: "/photography/pond-in-bloom-restored.webp",
     alt: "Pink water lilies rise above round lily pads and reflect in a pond.",
-    caption: "Pond in bloom",
-    width: 1600,
-    height: 1578,
+    caption: "Pond in bloom · AI-assisted restoration",
+    width: 1268,
+    height: 1241,
   },
   {
     id: "orange-blossoms",
