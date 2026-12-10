@@ -1,5 +1,5 @@
-:HL["/_next/static/css/5f052f50ea3a9d18.css","style"]
+:HL["/_next/static/css/0bc6a8cc3f715958.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"amazon","s":[]},"h":96,"c":"$Q3"}]]
 1:[["children",{"s":"work","h":96,"c":"$Q2"}]]
-0:{"b":"LstJwMgiDJ-A3W8Ty5AzB","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"Q2mLRwTmIygWzClFtfyiM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

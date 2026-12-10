@@ -1,0 +1,5 @@
+:HL["/_next/static/css/0bc6a8cc3f715958.css","style"]
+:HL["/photography/jaismeen-kaur.jpg","image"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"Q2mLRwTmIygWzClFtfyiM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

@@ -1,0 +1,35 @@
+1:"$Sreact.fragment"
+2:"static/chunks/500-4af1453abe7ff604.js"
+3:"static/chunks/946-87b407eb6971fb8a.js"
+4:"static/chunks/app/projects/page-2862c8f62ab2d91c.js"
+5:I[8500,["500","$2","946","$3","893","$4"],""]
+6:I[7121,[],""]
+7:I[4581,[],""]
+e:I[8076,["500","$2","946","$3","893","$4"],"default"]
+f:I[484,[],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[484,[],"$13"]
+15:"MetadataBoundary"
+16:I[484,[],"$15"]
+:HL["/_next/static/css/0bc6a8cc3f715958.css","style"]
+9:X
+c:X
+c:C
+d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"frame editorial-page","id":"main","children":[["$","$L5",null,{"className":"back","href":"/#experience","children":"Back to work"}],["$","header",null,{"className":"page-heading","children":[["$","h1",null,{"children":"Project index"}],["$","p",null,{"children":"Case studies in software engineering, applied machine learning, and product."}]]}],["$","section",null,{"id":"projects","aria-label":"Project case studies","children":["$","$Le",null,{}]}]]}],null,["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$9"}}]]
+a:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/0bc6a8cc3f715958.css","precedence":"next"}]],["$","html",null,{"lang":"en","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"frame top-inner","children":[["$","$L5",null,{"className":"wordmark","href":"/","aria-label":"Jaismeen Kaur, home","children":[["$","span",null,{"className":"monogram","aria-hidden":"true","children":"JK"}]," Jaismeen Kaur"]}],["$","nav",null,{"aria-label":"Main navigation","children":[["$","$L5",null,{"href":"/#experience","children":"Work"}],["$","$L5",null,{"href":"/projects/","children":"Projects"}],["$","$L5",null,{"href":"/research/","children":"Research"}],["$","$L5",null,{"href":"/journal/","children":"Journal"}],["$","$L5",null,{"href":"/about/","children":"About"}],["$","$L5",null,{"href":"/#contact","className":"nav-contact","children":"Contact"}]]}]]}]}],["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}],["$","footer",null,{"className":"frame footer","children":[["$","$L5",null,{"href":"/","className":"wordmark","children":[["$","span",null,{"className":"monogram","aria-hidden":"true","children":"JK"}]," Jaismeen Kaur"]}],["$","div",null,{"children":[["$","a",null,{"href":"https://github.com/jais2615","children":"GitHub"}],["$","a",null,{"href":"https://www.linkedin.com/in/jaismeenkaurr/","children":"LinkedIn"}],["$","a",null,{"href":"mailto:jaismeenkaur2615@gmail.com","children":"Email"}]]}]]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Project index · Jaismeen Kaur"}],["$","meta","1",{"name":"description","content":"Jaismeen Kaur, Engineering Physics at IIT Guwahati. Software engineering, applied machine learning, data science and quantum research."}],["$","link","2",{"rel":"canonical","href":"https://jais2615.github.io/projects/"}],["$","meta","3",{"property":"og:title","content":"Jaismeen Kaur · Engineering Portfolio"}],["$","meta","4",{"property":"og:description","content":"Jaismeen Kaur, Engineering Physics at IIT Guwahati. Software engineering, applied machine learning, data science and quantum research."}],["$","meta","5",{"property":"og:site_name","content":"Jaismeen Kaur"}],["$","meta","6",{"property":"og:image","content":"https://jais2615.github.io/share.png"}],["$","meta","7",{"property":"og:image:width","content":"1200"}],["$","meta","8",{"property":"og:image:height","content":"630"}],["$","meta","9",{"property":"og:image:alt","content":"Jaismeen Kaur · Engineering Physics, IIT Guwahati"}],["$","meta","10",{"property":"og:type","content":"website"}],["$","meta","11",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","12",{"name":"twitter:title","content":"Jaismeen Kaur · Engineering Portfolio"}],["$","meta","13",{"name":"twitter:description","content":"Jaismeen Kaur, Engineering Physics at IIT Guwahati. Software engineering, applied machine learning, data science and quantum research."}],["$","meta","14",{"name":"twitter:image","content":"https://jais2615.github.io/share.png"}],"$L17","$L18","$L19","$L1a","$L1b"]}]}],null]}],null]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"Q2mLRwTmIygWzClFtfyiM"}
+1e:I[6869,[],"IconMark"]
+11:null
+17:["$","meta","15",{"name":"twitter:image:alt","content":"Jaismeen Kaur · Engineering Physics, IIT Guwahati"}]
+18:["$","meta","16",{"name":"twitter:image:width","content":"1200"}]
+19:["$","meta","17",{"name":"twitter:image:height","content":"630"}]
+1a:["$","link","18",{"rel":"icon","href":"/icon.svg"}]
+1b:["$","$L1e","19",{}]
+9:300
+1d:true
+9:C
+b:"$undefined"
+8:"$undefined"
+1c:"$undefined"
+12:"$undefined"
